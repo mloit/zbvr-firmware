@@ -11,6 +11,8 @@ This repository is intended to work in conjunction with the [PCB I designed](htt
 
 This firmware is a complete refactor of Zion's original `5.9.1` "Baseline" firmware. A number of changes to the original firmware have been made to improve stability, and the overall user experience. In addition a number of configurable options are available for customizing the user experience on your radio. (See [Customization](#customization) below for details) See the release notes for the [latest release](https://github.com/mloit/zbvr-firmware/releases/latest) for full details.
 
+Want to support my efforts? Feel free to [Buy me a Coffee][support]
+
 ### Summary of features
 
 - Centralized configuration settings into 'config.py'
@@ -205,4 +207,8 @@ To clean your disk run `dot_clean /Volumes/<Volume Name>` in a `Terminal` comman
 
 ---
 All code in the 5.x.x versions is Copyright Zion Brock<br>
-All code starting at 26.0.0 and beyond is Copyright Mark Loit
+All code starting at 26.0.0 and beyond is Copyright Mark Loit<br>
+Want to support my efforts? Feel free to [Buy me a Coffee][support]
+
+
+[support]: https://buymeacoffee.com/canadianavenger
